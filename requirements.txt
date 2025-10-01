@@ -1,0 +1,24 @@
+# FastAPI and related dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# Database dependencies
+sqlalchemy==1.4.49
+pymysql==1.1.0
+cryptography==41.0.7
+
+# HTTP requests
+requests==2.31.0
+
+# Task queue
+celery==5.2.7
+redis==5.0.1
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Data validation
+pydantic==2.5.0
+
+# Logging (built-in with Python, but including for completeness)
+# logging is part of Python standard library
